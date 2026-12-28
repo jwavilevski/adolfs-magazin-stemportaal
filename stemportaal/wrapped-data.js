@@ -56,9 +56,9 @@ window.MAGAZIN_WRAPPED = {
       "month": 0,
       "scope": "2026",
       "title": "Minecraft MVP",
-      "question": "Wie noemde Minecraft, trim, nether en elytra het vaakst in 2026?",
+      "question": "Wie verdient de titel Minecraft MVP van 2026?",
       "metric": "Minecraft, trim, nether en elytra · woordvermeldingen",
-      "type": "objective",
+      "type": "hybrid",
       "nominations": [
         {
           "id": "deiz",
@@ -133,9 +133,9 @@ window.MAGAZIN_WRAPPED = {
       "month": 2,
       "scope": "2026",
       "title": "The Ragebait Radar",
-      "question": "Wie gebruikte het woord ragebait (of een variant) het vaakst in 2026?",
-      "metric": "Woorden met “ragebait” erin, inclusief ragebaiten en geragebait",
-      "type": "objective",
+      "question": "Wie was de grootste ragebaiter van de Bunker in 2026?",
+      "metric": "Startpunten: woorden met “ragebait” erin (niet een meting van werkelijk ragebaitgedrag)",
+      "type": "hybrid",
       "nominations": [
         {
           "id": "deiz",
@@ -209,9 +209,9 @@ window.MAGAZIN_WRAPPED = {
       "month": 4,
       "scope": "2026",
       "title": "The Gaming Grinder",
-      "question": "Wie stuurde in 2026 de meeste berichten in #gamen?",
+      "question": "Wie was de grootste gamer van de Bunker in 2026?",
       "metric": "Berichten in #gamen (geen speeluren)",
-      "type": "objective",
+      "type": "hybrid",
       "nominations": [
         {
           "id": "deiz",
@@ -401,48 +401,49 @@ window.MAGAZIN_WRAPPED = {
     {
       "month": 9,
       "scope": "2026",
-      "title": "The Essay Writer",
-      "question": "Wie stuurde in 2026 de meeste berichten van minstens 100 tekens?",
-      "metric": "Berichten met minstens 100 Unicode-tekens na het trimmen",
-      "type": "objective",
+      "title": "The Plot Twist Award",
+      "question": "Wie dropte in 2026 de meest onverwachte lore alsof het de normaalste zaak ter wereld was?",
+      "metric": "Vrije jurykeuze · alle vier beginnen op 0 punten",
+      "type": "subjective",
       "nominations": [
+        {
+          "id": "deiz",
+          "name": "Diede",
+          "alias": "volette 💅 / Deiz",
+          "score": 0,
+          "unit": "punten"
+        },
         {
           "id": "pika",
           "name": "Jarne",
           "alias": "pikahutser",
-          "score": 26,
-          "unit": "lange berichten"
+          "score": 0,
+          "unit": "punten"
         },
         {
           "id": "sdaggy",
           "name": "Jonah",
           "alias": "sdaggy / Jawvi",
-          "score": 137,
-          "unit": "lange berichten"
+          "score": 0,
+          "unit": "punten"
         },
         {
           "id": "niem",
           "name": "Niel",
           "alias": "rah die rah / Niem",
-          "score": 40,
-          "unit": "lange berichten"
-        },
-        {
-          "id": "robin",
-          "name": "Robin",
-          "alias": "Robin Moldroid",
-          "score": 16,
-          "unit": "lange berichten"
+          "score": 0,
+          "unit": "punten"
         }
-      ]
+      ],
+      "manual": true
     },
     {
       "month": 10,
       "scope": "2026",
       "title": "The Emoji Machine",
-      "question": "Wie gebruikte in 2026 de meeste emoji’s in zijn berichten?",
+      "question": "Wie verdient de titel Emoji Machine van 2026?",
       "metric": "Emoji’s in berichttekst, inclusief custom emoji’s (geen losse reactions)",
-      "type": "objective",
+      "type": "hybrid",
       "nominations": [
         {
           "id": "deiz",
