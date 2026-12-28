@@ -3,7 +3,7 @@
 // Vul enkel je Project URL en publishable (of legacy anon) key in.
 // Nooit een secret key / service_role key of de host- en stemcodes hier plakken!
 window.MAGAZIN_AWARD_CONFIG = {
-  mode: 'supebase', // 'local' of 'supabase'
+  mode: 'supabase', // 'local' of 'supabase'
   supabaseUrl: 'https://mzdpxobmojkmfqfvzlgy.supabase.co', // https://xxxxxxxx.supabase.co
   publishableKey: 'sb_publishable_12OPtU9_eq9Vp2zsHtfQYA_ZvleH8_D', // sb_publishable_... of legacy anon JWT
   pollMs: 1800,
