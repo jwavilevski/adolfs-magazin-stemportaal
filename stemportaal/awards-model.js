@@ -1,12 +1,10 @@
 'use strict';
 window.MagazinAwardModel=(()=>{
- const types=['objective','hybrid','objective','subjective','objective','subjective','subjective','hybrid','subjective','objective','objective','hybrid'];
  const jurors=[{id:'sdaggy',name:'Jonah'},{id:'pika',name:'Jarne'},{id:'niem',name:'Niel'},{id:'deiz',name:'Diede'}];
  const months=['Januari','Februari','Maart','April','Mei','Juni','Juli','Augustus','September','Oktober','November','December'];
  const portraits={niem:['a',302,185],deiz:['a',580,244],brent:['a',887,210],thomab:['b',338,175],sdaggy:['b',594,225],pika:['b',854,222]};
  const data=window.MAGAZIN_WRAPPED;
- const objectiveQuestions={0:'Wie noemde Minecraft-gerelateerde woorden het vaakst?',2:'Wie gebruikte de meeste studiewoorden?',4:'Wie stuurde de meeste berichten in #gamen?',9:'Wie stuurde de meeste berichten van minstens 100 tekens?',10:'Wie gebruikte de meeste emoji’s in berichten?'};
- const awards=data.awards.map((a,i)=>{const max=Math.max(...a.nominations.map(n=>n.score),1);return {...a,question:objectiveQuestions[i]||a.question,metric:i===0?'Minecraft, trim, nether en elytra':a.metric,type:types[i],nominations:a.nominations.map(n=>({...n,base:types[i]==='objective'?n.score:types[i]==='hybrid'?Math.round(16*n.score/max):0}))};});
+ const awards=data.awards.map(a=>{const max=Math.max(...a.nominations.map(n=>n.score),1);return {...a,nominations:a.nominations.map(n=>({...n,base:a.type==='objective'?n.score:a.type==='hybrid'?Math.round(16*n.score/max):0}))};});
  const titles={objective:'Data-award',hybrid:'Data + jury',subjective:'Jury-award'};
  const fresh=()=>({phase:'nominees',ballots:[],revealed:0,voted:0});
  const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));

@@ -54,36 +54,38 @@ window.MAGAZIN_WRAPPED = {
   "awards": [
     {
       "month": 0,
+      "scope": "2026",
       "title": "Minecraft MVP",
-      "question": "Wie verdient de Minecraft-kroon?",
-      "metric": "Minecraft- en trimvermeldingen",
+      "question": "Wie noemde Minecraft, trim, nether en elytra het vaakst in 2026?",
+      "metric": "Minecraft, trim, nether en elytra · woordvermeldingen",
+      "type": "objective",
       "nominations": [
         {
           "id": "deiz",
           "name": "Diede",
           "alias": "volette 💅 / Deiz",
-          "score": 1,
+          "score": 4,
           "unit": "vermeldingen"
         },
         {
           "id": "pika",
           "name": "Jarne",
           "alias": "pikahutser",
-          "score": 0,
+          "score": 1,
           "unit": "vermeldingen"
         },
         {
           "id": "sdaggy",
           "name": "Jonah",
           "alias": "sdaggy / Jawvi",
-          "score": 2,
+          "score": 19,
           "unit": "vermeldingen"
         },
         {
           "id": "niem",
           "name": "Niel",
           "alias": "rah die rah / Niem",
-          "score": 10,
+          "score": 14,
           "unit": "vermeldingen"
         }
       ],
@@ -91,396 +93,421 @@ window.MAGAZIN_WRAPPED = {
     },
     {
       "month": 1,
+      "scope": "2026",
       "title": "The Badminton Analyst",
-      "question": "Wie leverde de beste badmintoncommentaar?",
+      "question": "Wie leverde in 2026 de beste badmintoncommentaar?",
       "metric": "Berichten in #bloekminton",
+      "type": "hybrid",
       "nominations": [
         {
           "id": "deiz",
           "name": "Diede",
           "alias": "volette 💅 / Deiz",
-          "score": 87,
+          "score": 819,
           "unit": "berichten"
         },
         {
           "id": "pika",
           "name": "Jarne",
           "alias": "pikahutser",
-          "score": 89,
+          "score": 696,
           "unit": "berichten"
         },
         {
           "id": "sdaggy",
           "name": "Jonah",
           "alias": "sdaggy / Jawvi",
-          "score": 65,
+          "score": 1153,
           "unit": "berichten"
         },
         {
           "id": "niem",
           "name": "Niel",
           "alias": "rah die rah / Niem",
-          "score": 68,
+          "score": 681,
           "unit": "berichten"
         }
       ]
     },
     {
       "month": 2,
-      "title": "The Thesis Talker",
-      "question": "Wie bracht de beste studie-lore?",
-      "metric": "Vermeldingen van thesis, school, word, leren en examen(s)",
+      "scope": "2026",
+      "title": "The Ragebait Radar",
+      "question": "Wie gebruikte het woord ragebait (of een variant) het vaakst in 2026?",
+      "metric": "Woorden met “ragebait” erin, inclusief ragebaiten en geragebait",
+      "type": "objective",
       "nominations": [
         {
           "id": "deiz",
           "name": "Diede",
           "alias": "volette 💅 / Deiz",
-          "score": 4,
+          "score": 8,
+          "unit": "vermeldingen"
+        },
+        {
+          "id": "pika",
+          "name": "Jarne",
+          "alias": "pikahutser",
+          "score": 10,
           "unit": "vermeldingen"
         },
         {
           "id": "sdaggy",
           "name": "Jonah",
           "alias": "sdaggy / Jawvi",
-          "score": 2,
+          "score": 28,
           "unit": "vermeldingen"
         },
         {
           "id": "niem",
           "name": "Niel",
           "alias": "rah die rah / Niem",
-          "score": 6,
-          "unit": "vermeldingen"
-        },
-        {
-          "id": "robin",
-          "name": "Robin",
-          "alias": "Robin Moldroid",
-          "score": 4,
+          "score": 12,
           "unit": "vermeldingen"
         }
       ]
     },
     {
       "month": 3,
+      "scope": "2026",
       "title": "The Backrooms Coordinator",
-      "question": "Wie hield de gameplannen levend?",
-      "metric": "Vermeldingen van backrooms, phasmo en brales",
+      "question": "Wie hield de plannen voor Backrooms, Phasmo en Brales het best levend in 2026?",
+      "metric": "Nominaties: vermeldingen van backrooms, phasmo en brales",
+      "type": "subjective",
       "nominations": [
         {
           "id": "deiz",
           "name": "Diede",
           "alias": "volette 💅 / Deiz",
-          "score": 12,
+          "score": 44,
           "unit": "vermeldingen"
         },
         {
           "id": "sdaggy",
           "name": "Jonah",
           "alias": "sdaggy / Jawvi",
-          "score": 20,
+          "score": 59,
           "unit": "vermeldingen"
         },
         {
           "id": "niem",
           "name": "Niel",
           "alias": "rah die rah / Niem",
-          "score": 10,
+          "score": 30,
           "unit": "vermeldingen"
         },
         {
           "id": "robin",
           "name": "Robin",
           "alias": "Robin Moldroid",
-          "score": 14,
+          "score": 35,
           "unit": "vermeldingen"
         }
       ]
     },
     {
       "month": 4,
+      "scope": "2026",
       "title": "The Gaming Grinder",
-      "question": "Wie was dé gaming-MVP van mei?",
-      "metric": "Berichten in #gamen",
+      "question": "Wie stuurde in 2026 de meeste berichten in #gamen?",
+      "metric": "Berichten in #gamen (geen speeluren)",
+      "type": "objective",
       "nominations": [
         {
           "id": "deiz",
           "name": "Diede",
           "alias": "volette 💅 / Deiz",
-          "score": 111,
+          "score": 670,
           "unit": "berichten"
         },
         {
           "id": "sdaggy",
           "name": "Jonah",
           "alias": "sdaggy / Jawvi",
-          "score": 114,
+          "score": 756,
           "unit": "berichten"
         },
         {
           "id": "niem",
           "name": "Niel",
           "alias": "rah die rah / Niem",
-          "score": 101,
+          "score": 371,
           "unit": "berichten"
         },
         {
           "id": "robin",
           "name": "Robin",
           "alias": "Robin Moldroid",
-          "score": 128,
+          "score": 338,
           "unit": "berichten"
         }
       ]
     },
     {
       "month": 5,
-      "title": "The Study Break",
-      "question": "Wie leverde de beste blok-lore?",
-      "metric": "Vermeldingen van studie, school, blok en examens",
+      "scope": "2026",
+      "title": "The Toxicity Award",
+      "question": "Wie was volgens de jury de meest toxische persoon van 2026?",
+      "metric": "Vrije jurykeuze · alle vier beginnen op 0 punten",
+      "type": "subjective",
       "nominations": [
         {
-          "id": "buiksy",
-          "name": "Buiksy",
-          "alias": "buiksy",
-          "score": 7,
-          "unit": "vermeldingen"
+          "id": "deiz",
+          "name": "Diede",
+          "alias": "volette 💅 / Deiz",
+          "score": 0,
+          "unit": "punten"
         },
         {
           "id": "pika",
           "name": "Jarne",
           "alias": "pikahutser",
-          "score": 2,
-          "unit": "vermeldingen"
+          "score": 0,
+          "unit": "punten"
         },
         {
           "id": "sdaggy",
           "name": "Jonah",
           "alias": "sdaggy / Jawvi",
-          "score": 5,
-          "unit": "vermeldingen"
+          "score": 0,
+          "unit": "punten"
         },
         {
           "id": "niem",
           "name": "Niel",
           "alias": "rah die rah / Niem",
-          "score": 3,
-          "unit": "vermeldingen"
+          "score": 0,
+          "unit": "punten"
         }
-      ]
+      ],
+      "manual": true
     },
     {
       "month": 6,
-      "title": "The Sidequest MVP",
-      "question": "Wie had de beste zomer-lore?",
-      "metric": "Berichten in #algemeen",
+      "scope": "2026",
+      "title": "Clueless of the Year",
+      "question": "Wie was in 2026 het vaakst compleet clueless, maar rotsvast overtuigd van zichzelf?",
+      "metric": "Vrije jurykeuze · alle vier beginnen op 0 punten",
+      "type": "subjective",
       "nominations": [
         {
           "id": "deiz",
           "name": "Diede",
           "alias": "volette 💅 / Deiz",
-          "score": 115,
-          "unit": "berichten"
+          "score": 0,
+          "unit": "punten"
+        },
+        {
+          "id": "pika",
+          "name": "Jarne",
+          "alias": "pikahutser",
+          "score": 0,
+          "unit": "punten"
         },
         {
           "id": "sdaggy",
           "name": "Jonah",
           "alias": "sdaggy / Jawvi",
-          "score": 138,
-          "unit": "berichten"
+          "score": 0,
+          "unit": "punten"
         },
         {
           "id": "niem",
           "name": "Niel",
           "alias": "rah die rah / Niem",
-          "score": 37,
-          "unit": "berichten"
-        },
-        {
-          "id": "robin",
-          "name": "Robin",
-          "alias": "Robin Moldroid",
-          "score": 90,
-          "unit": "berichten"
+          "score": 0,
+          "unit": "punten"
         }
-      ]
+      ],
+      "manual": true
     },
     {
       "month": 7,
-      "title": "The Professional Planner",
-      "question": "Wie verdient de planningstrofee?",
-      "metric": "Berichten in #liechtenstein-trip",
+      "scope": "2026",
+      "title": "The Excuse King",
+      "question": "Wie bedacht in 2026 de beste excuses om niet naar een call, gamesessie of afspraak te komen?",
+      "metric": "Vrije jurykeuze · alle vier beginnen op 0 punten",
+      "type": "subjective",
       "nominations": [
         {
           "id": "deiz",
           "name": "Diede",
           "alias": "volette 💅 / Deiz",
-          "score": 123,
-          "unit": "berichten"
+          "score": 0,
+          "unit": "punten"
         },
         {
           "id": "pika",
           "name": "Jarne",
           "alias": "pikahutser",
-          "score": 46,
-          "unit": "berichten"
+          "score": 0,
+          "unit": "punten"
         },
         {
           "id": "sdaggy",
           "name": "Jonah",
           "alias": "sdaggy / Jawvi",
-          "score": 108,
-          "unit": "berichten"
+          "score": 0,
+          "unit": "punten"
         },
         {
           "id": "niem",
           "name": "Niel",
           "alias": "rah die rah / Niem",
-          "score": 31,
-          "unit": "berichten"
+          "score": 0,
+          "unit": "punten"
         }
-      ]
+      ],
+      "manual": true
     },
     {
       "month": 8,
+      "scope": "2026",
       "title": "The Meme Editor",
-      "question": "Wie leverde de beste memes?",
-      "metric": "Berichten in #memes",
+      "question": "Wie maakte of deelde de beste memes van 2026?",
+      "metric": "Nominaties: berichten in #memes",
+      "type": "subjective",
       "nominations": [
         {
           "id": "deiz",
           "name": "Diede",
           "alias": "volette 💅 / Deiz",
-          "score": 139,
+          "score": 380,
           "unit": "berichten"
         },
         {
           "id": "pika",
           "name": "Jarne",
           "alias": "pikahutser",
-          "score": 78,
+          "score": 290,
           "unit": "berichten"
         },
         {
           "id": "sdaggy",
           "name": "Jonah",
           "alias": "sdaggy / Jawvi",
-          "score": 118,
+          "score": 514,
           "unit": "berichten"
         },
         {
           "id": "thomab",
           "name": "Thomas",
           "alias": "Thomab",
-          "score": 148,
+          "score": 340,
           "unit": "berichten"
         }
       ]
     },
     {
       "month": 9,
+      "scope": "2026",
       "title": "The Essay Writer",
-      "question": "Wie leverde het sterkste statement?",
-      "metric": "Berichten met minstens 100 tekens",
+      "question": "Wie stuurde in 2026 de meeste berichten van minstens 100 tekens?",
+      "metric": "Berichten met minstens 100 Unicode-tekens na het trimmen",
+      "type": "objective",
       "nominations": [
         {
-          "id": "deiz",
-          "name": "Diede",
-          "alias": "volette 💅 / Deiz",
-          "score": 1,
+          "id": "pika",
+          "name": "Jarne",
+          "alias": "pikahutser",
+          "score": 26,
           "unit": "lange berichten"
         },
         {
           "id": "sdaggy",
           "name": "Jonah",
           "alias": "sdaggy / Jawvi",
-          "score": 8,
+          "score": 137,
           "unit": "lange berichten"
         },
         {
           "id": "niem",
           "name": "Niel",
           "alias": "rah die rah / Niem",
-          "score": 1,
+          "score": 40,
           "unit": "lange berichten"
         },
         {
           "id": "robin",
           "name": "Robin",
           "alias": "Robin Moldroid",
-          "score": 1,
+          "score": 16,
           "unit": "lange berichten"
         }
       ]
     },
     {
       "month": 10,
+      "scope": "2026",
       "title": "The Emoji Machine",
-      "question": "Wie gaf de chat de beste reacties?",
-      "metric": "Emoji’s in berichten (geen losse reactions)",
+      "question": "Wie gebruikte in 2026 de meeste emoji’s in zijn berichten?",
+      "metric": "Emoji’s in berichttekst, inclusief custom emoji’s (geen losse reactions)",
+      "type": "objective",
       "nominations": [
         {
           "id": "deiz",
           "name": "Diede",
           "alias": "volette 💅 / Deiz",
-          "score": 21,
+          "score": 126,
           "unit": "emoji’s"
         },
         {
           "id": "pika",
           "name": "Jarne",
           "alias": "pikahutser",
-          "score": 26,
+          "score": 172,
           "unit": "emoji’s"
         },
         {
           "id": "sdaggy",
           "name": "Jonah",
           "alias": "sdaggy / Jawvi",
-          "score": 5,
+          "score": 81,
           "unit": "emoji’s"
         },
         {
           "id": "niem",
           "name": "Niel",
           "alias": "rah die rah / Niem",
-          "score": 4,
+          "score": 454,
           "unit": "emoji’s"
         }
       ]
     },
     {
       "month": 11,
+      "scope": "2026",
       "title": "The Final Boss",
-      "question": "Wie is jouw Bunker-MVP van december?",
+      "question": "Wie verdient de ultieme Bunker-MVP-titel van heel 2026?",
       "metric": "Totaal aantal berichten",
+      "type": "hybrid",
       "nominations": [
         {
           "id": "deiz",
           "name": "Diede",
           "alias": "volette 💅 / Deiz",
-          "score": 748,
+          "score": 4333,
           "unit": "berichten"
         },
         {
           "id": "pika",
           "name": "Jarne",
           "alias": "pikahutser",
-          "score": 1212,
+          "score": 3344,
           "unit": "berichten"
         },
         {
           "id": "sdaggy",
           "name": "Jonah",
           "alias": "sdaggy / Jawvi",
-          "score": 1133,
+          "score": 4844,
           "unit": "berichten"
         },
         {
           "id": "niem",
           "name": "Niel",
           "alias": "rah die rah / Niem",
-          "score": 396,
+          "score": 2310,
           "unit": "berichten"
         }
       ]
