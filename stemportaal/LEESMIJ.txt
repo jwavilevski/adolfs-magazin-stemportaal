@@ -1,0 +1,11 @@
+DIT IS HET LOSSE ONLINE STEMPORTAAL
+Publiceer de inhoud van deze map, niet de rest van het privé-magazine.
+Het bevat uitsluitend awardnominaties, portretten en de benodigde scripts.
+Vraag toestemming voor de foto's/namen voordat je publiek host.
+1. Installeer supabase-awards.sql uit de hoofdmap in je eigen Free-project.
+2. Vul awards-config.js in deze map in: mode: 'supabase', Project URL, publishable key.
+3. Upload deze mapinhoud naar je statische HTTPS-host.
+4. Vul votePageUrl in de config in de hoofdmap met de online URL van dit portaal.
+5. Open het volledige magazine via HTTP(S), verbind als host en deel de privé-stemlinks.
+Zie AWARDS-STEMMEN.txt in de hoofdmap voor alle stappen. Publiceer geen hostcodes,
+persoonlijke stemcodes, databasewachtwoord of secret/service-role keys.
